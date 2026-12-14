@@ -1,0 +1,10 @@
+Check,Expected,Actual,Passed
+Rental Record Count,16044.0,16044.0,True
+Payment Record Count,16044.0,16044.0,True
+Total Revenue,67406.56,67406.56,True
+Duplicate Rentals,0.0,0.0,True
+Duplicate Payments,0.0,0.0,True
+Missing Return Dates,183.0,183.0,True
+Negative Rental Duration,0.0,0.0,True
+Negative Payments,0.0,0.0,True
+Incorrect Late Days,0.0,0.0,True
